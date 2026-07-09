@@ -3,7 +3,7 @@
   "short_name": "saosbot",
   "start_url": "/?utm_source=homescreen",
   "background_color": "#ffffff",
-  "theme_color": "#ff5722",
+  "theme_color": "#ffffff",
   "display": "standalone",
   "orientation": "portrait",
   "icons": [
